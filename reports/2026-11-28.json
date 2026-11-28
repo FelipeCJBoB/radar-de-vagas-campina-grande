@@ -1,38 +1,37 @@
 {
  "run_date": "2026-11-28",
  "run_date_br": "28/11/2026",
- "run_time": "11:13",
- "lookback_days": 7,
+ "run_time": "11:55",
+ "lookback_days": 20,
  "jobs": [
   {
-   "source": "indeed",
-   "title": "Estagiário de Direito",
-   "company": "Meet Recrutamento e Seleção",
-   "url": "https://br.indeed.com/viewjob?jk=af0ae1d5668a96b9",
-   "location": "Campina Grande, PB, BR",
+   "source": "linkedin",
+   "title": "Auxiliar de TI",
+   "company": "Giuseppestuckert",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-de-ti-at-giuseppestuckert-4493041053",
+   "location": "Campina Grande, PB",
    "city": "Campina Grande",
    "state": "PB",
    "remote": false,
    "workplace": "unknown",
-   "date_posted": "2026-11-26",
-   "description": "VAGA – ATENDENTE COMERCIAL | ESCRITÓRIO DE ADVOCACIA\n\nLocal: Catolé, Campina Grande/PB\n\nModalidade: Presencial\n\nRegime de contratação: CLT\n\nHorário: Segunda a sexta-feira, das 8h às 17h\n\nREMUNERAÇÃO E BENEFÍCIOS\n\n* Salário fixo: R$ 1.800,00;\n* Vale-transporte (VT);\n* Bonificações por resultados;\n* Expectativa de ganhos de R$ 2.100,00 a R$ 2.500,00 ou mais, conforme desempenho.\n\nSOBRE A OPORTUNIDADE\n\nEscritório de advocacia especializado em Direito do Consumidor busca Atendente Comercial para atender potenciais clientes, apresentar os serviços jurídicos e contribuir para o fechamento de contratos. Procuramos profissional comunicativo, persuasivo e focado em resultados.\n\nPRINCIPAIS ATIVIDADES\n\n* Atender e qualificar potenciais clientes por WhatsApp e telefone;\n* Apresentar os serviços jurídicos na área de Direito do Consumidor;\n* Realizar negociações e apoiar o fechamento de contratos;\n* Agendar reuniões e acompanhar clientes até a contratação;\n* Registrar atendimentos e atualizar informações no CRM;\n* Realizar follow-up de oportunidades comerciais.\n\nREQUISITOS\n\n* Ensino médio completo;\n* Experiência com atendimento ao cliente ou vendas;\n* Boa comunicação, persuasão e habilidade de negociação;\n* Organização e foco em metas e resultados;\n* Facilidade com WhatsApp e ferramentas digitais.\n\nDIFERENCIAIS\n\n* Experiência com CRM, gestão de leads e funil de vendas;\n* Vivência na área comercial de escritórios de advocacia;\n* Conhecimento ou experiência com serviços jurídicos relacionados ao Direito do Consumidor.\n\n  \n\nEscolaridade Mínima: Ensino Médio (2º Grau)",
-   "tags": [],
+   "date_posted": "2026-11-24",
+   "description": "Nível de experiência (LinkedIn): Não aplicável. 🔎 Estamos Contratando Auxiliar de TI 📍 Local: Campina Grande - PB 🕒 Modelo de trabalho: Presencial 📅 Horário: Segunda a quinta: 07:00 às 17:00/ Sexta 07:00 às 16:00 - (1 hora de intervalo para almoço) ✨ Principais Responsabilidades Atuação em campo, realizando visitas constantes a canteiros de obras para montar, testar e garantir o funcionamento de toda a infraestrutura tecnológica. Prestar suporte técnico N1 e N2 (presencial nas obras e remoto) aos usuários, garantindo a resolução ágil de incidentes. Acompanhar, orientar e cobrar fornecedores de TI e telecomunicações (operadoras de internet, manutenção de equipamentos, etc.) diretamente nos locais de trabalho. Montar, configurar e realizar a manutenção preventiva e corretiva de computadores, impressoras e ativos de rede. Formação Ensino superior em andamento em Sistemas de informação, Ciência da Computação, Administração, ou áreas correlatas. ✨Diferencial CNH categoria B (Carteira Nacional de Habilitação) ativa. Experiência com sistemas de CFTV, relógios de ponto, catracas ou controle de acesso em obras. Familiaridade com sistemas de gestão de chamados (GLPI, Zendesk, Jira Service Desk, etc.). ✨ Benefícios 🍽️ Vale-refeição /alimentação R$ 250,00 (Após o prazo de experiência, 90 dias) 🍽️ Cesta básica 🧠 Apoio psicológico 📈 Ambiente colaborativo e com oportunidades de crescimento ✅ PLR 📈 Totalpass 📍Day Off (Após o prazo de experiência, 90 dias)",
+   "tags": [
+    "nivel:Não aplicável"
+   ],
    "external_id": null,
-   "category": "estagio_geral_escritorio",
+   "category": "estagio_suporte_ti",
    "categories": [
-    "estagio_geral_escritorio",
-    "estagio_comercial_atendimento"
+    "estagio_suporte_ti"
    ],
    "seniority": "junior",
    "matched_city": "Campina Grande",
-   "score": 95,
+   "score": 90,
    "reasons": [
-    "Estágio Geral em Escritório (+30)",
-    "prioridade da categoria (+3)",
-    "também: Estágio Comercial e Atendimento (+3)",
+    "Estágio em Suporte e TI (+30)",
+    "prioridade da categoria (+10)",
     "júnior/estágio (+25)",
     "Campina Grande (+20)",
-    "skills: atendimento, organizacao, comunicacao (+9)",
     "publicada há ≤7 dias (+5)"
    ],
    "fit": null,
@@ -40,9 +39,45 @@
    "is_new": true,
    "aliases": [],
    "skills": [
-    "crm"
+    "jira"
    ],
-   "id": "f95f02043f6d7a4f",
+   "id": "d5f3da6f3260c1b8",
+   "age_days": 4
+  },
+  {
+   "source": "gupy",
+   "title": "Técnico de Informática",
+   "company": "Unimed Campina Grande",
+   "url": "https://unimedcampinagrande.gupy.io/job/eyJqb2JJZCI6MTI5NDg2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-26",
+   "description": "A Unimed Campina Grande está realizando seleção para contratação de Profissional para preenchimento de vaga para o cargo de Técnico em InformáticaResponsabilidades e atribuiçõesDetectar e corrigir problemas com os equipamentos, testando-os, pesquisando e estudando soluções e simulando alterações a fim de assegurar a normalidade dos trabalhos em todas as áreas da empresa;Instalar e testar os equipamentos adquiridos pela empresa controlando o termo de garantia e documentação dos mesmos;Atender os usuários, prestando suporte técnico, subsidiando -os de informações pertinentes a equipamentos, registrando e definindo prioridades no atendimento a reclamações, providenciando a manutenção e orientando nas soluções e/ou consultas quando necessário a fim de restabelecer a normalidade dos serviços;Identificar problemas de sistemas operacionais de estação de trabalho, detectando os defeitos, providenciando a visita da assistência técnica, quando necessário, auxiliando na manutenção;Treinar os usuários nos aplicativos disponíveis, dando suporte na solução de problemas;Configurar Sistemas Operacionais e aplicativos estações de trabalho, visando corrigir falhas e/ou atender alterações de sistemas e necessidades novas;Executa tarefas de caráter técnico relativo à manutenção preventiva e corretiva de equipamentos de informática e sistemas operacionais, para o funcionamento adequado dos recursos computacionais;Pesquisar, estudar manuais e outras fontes de conhecimento técnico, visando ao aumento de produtividade e otimização da utilização de recursos disponíveis na empresa;Organizar e catalogar a documentação dos equipamentos e sistemas operacionais das estações de trabalho e demais softwares de acordo com o padrão adotado pela Unimed campina Grande;Contribuir para a prevenção e solução de problemas, orientando a área usuária quanto à utilização dos ambientes operacionais de sua responsabilidade;Controlar o estoque de peças de reposição dos equipamentos do parque tecnológico da empresa;Montagem e instalação dos equipamentos de Informática;Catalogar equipamentos em uso ou não;Providenciar o rodízio dos equipamentos, procurando evitar ociosidades e otimizando a utilização, de acordo com as necessidades dos usuários;Zelar pela guarda da documentação dos sistemas operacionais básicos.Requisitos e qualificaçõesEnsino médio completo;Curso técnico em informática;Realizar trabalho externos nos consultórios dos Médicos Cooperados, Clínicas e Laboratório, para instalação e manutenção dos leitores de cartão e biometria;Participação em eventos promovidos pela empresa, como Técnico responsável;Eventual disponibilidade de trabalho fora do horário normal;Bom relacionamento interpessoal.Informações adicionais🕛 Jornada Diurna de segunda a sexta-feira. 💰 Salário compatível com o mercado🍽️ Vale Alimentação🚌 Vale transporte📚 Universidade Corporativa com cursos reconhecidos pelo MEC📚 Incentivo acadêmico🧘Programas de saúde e bem estar",
+   "tags": [],
+   "external_id": "gupy:12948632",
+   "category": "estagio_suporte_ti",
+   "categories": [
+    "estagio_suporte_ti"
+   ],
+   "seniority": "unknown",
+   "matched_city": "Campina Grande",
+   "score": 73,
+   "reasons": [
+    "Estágio em Suporte e TI (+30)",
+    "prioridade da categoria (+10)",
+    "Campina Grande (+20)",
+    "skills: atendimento (+3)",
+    "publicada há ≤7 dias (+5)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": true,
+   "aliases": [],
+   "skills": [],
+   "id": "3337df440a2d3713",
    "age_days": 2
   },
   {
@@ -90,6 +125,46 @@
   },
   {
    "source": "linkedin",
+   "title": "Auxiliar Administrativo",
+   "company": "Unifacisa Centro Universitário",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-at-unifacisa-centro-universit%C3%A1rio-4491350700",
+   "location": "Campina Grande, PB",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-18",
+   "description": "Nível de experiência (LinkedIn): Não aplicável. Descrição Prestar suporte às atividades administrativas e operacionais da Biblioteca, contribuindo para a organização do acervo, atendimento aos usuários e bom funcionamento dos serviços oferecidos, garantindo agilidade, organização e qualidade no atendimento. Responsabilidades e atribuições Realizar atendimento presencial e/ou remoto aos alunos, professores e demais usuários da Biblioteca; Orientar os usuários quanto à utilização dos serviços, espaços e recursos disponíveis; Realizar empréstimos, devoluções, renovações e reservas de materiais bibliográficos; Efetuar cadastro e atualização de dados dos usuários e materiais no sistema da Biblioteca; Organizar, guardar e manter os materiais bibliográficos devidamente identificados e dispostos no acervo; Auxiliar na localização de livros, periódicos e demais materiais solicitados pelos usuários; Apoiar o controle do acervo, identificando materiais fora do lugar, danificados ou que necessitem de manutenção; Realizar conferência e organização de documentos, relatórios e registros administrativos; Apoiar processos de inventário e levantamento do acervo; Zelar pela organização e conservação dos espaços da Biblioteca; Auxiliar na elaboração e atualização de controles e planilhas; Apoiar as demais atividades administrativas e operacionais do setor, conforme necessidade. Requisitos e qualificações Ensino médio completo; Conhecimento básico em informática e pacote Office; Boa comunicação verbal e escrita; Organização e atenção aos detalhes; Facilidade para atendimento ao público; Perfil colaborativo e proativo.",
+   "tags": [
+    "nivel:Não aplicável"
+   ],
+   "external_id": null,
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo",
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 98,
+   "reasons": [
+    "Estágio Administrativo (+30)",
+    "prioridade da categoria (+8)",
+    "também: Estágio Geral em Escritório (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: pacote office, atendimento, organizacao, comunicacao (+12)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "3e13bd6e69258acd",
+   "age_days": 10
+  },
+  {
+   "source": "linkedin",
    "title": "Assistente Administrativo",
    "company": "Jobbol",
    "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-at-jobbol-4493985130",
@@ -129,6 +204,47 @@
    "skills": [],
    "id": "e5c5d3204a671927",
    "age_days": 4
+  },
+  {
+   "source": "indeed",
+   "title": "Estagiário de Direito",
+   "company": "Meet Recrutamento e Seleção",
+   "url": "https://br.indeed.com/viewjob?jk=af0ae1d5668a96b9",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-26",
+   "description": "VAGA – ATENDENTE COMERCIAL | ESCRITÓRIO DE ADVOCACIA\n\nLocal: Catolé, Campina Grande/PB\n\nModalidade: Presencial\n\nRegime de contratação: CLT\n\nHorário: Segunda a sexta-feira, das 8h às 17h\n\nREMUNERAÇÃO E BENEFÍCIOS\n\n* Salário fixo: R$ 1.800,00;\n* Vale-transporte (VT);\n* Bonificações por resultados;\n* Expectativa de ganhos de R$ 2.100,00 a R$ 2.500,00 ou mais, conforme desempenho.\n\nSOBRE A OPORTUNIDADE\n\nEscritório de advocacia especializado em Direito do Consumidor busca Atendente Comercial para atender potenciais clientes, apresentar os serviços jurídicos e contribuir para o fechamento de contratos. Procuramos profissional comunicativo, persuasivo e focado em resultados.\n\nPRINCIPAIS ATIVIDADES\n\n* Atender e qualificar potenciais clientes por WhatsApp e telefone;\n* Apresentar os serviços jurídicos na área de Direito do Consumidor;\n* Realizar negociações e apoiar o fechamento de contratos;\n* Agendar reuniões e acompanhar clientes até a contratação;\n* Registrar atendimentos e atualizar informações no CRM;\n* Realizar follow-up de oportunidades comerciais.\n\nREQUISITOS\n\n* Ensino médio completo;\n* Experiência com atendimento ao cliente ou vendas;\n* Boa comunicação, persuasão e habilidade de negociação;\n* Organização e foco em metas e resultados;\n* Facilidade com WhatsApp e ferramentas digitais.\n\nDIFERENCIAIS\n\n* Experiência com CRM, gestão de leads e funil de vendas;\n* Vivência na área comercial de escritórios de advocacia;\n* Conhecimento ou experiência com serviços jurídicos relacionados ao Direito do Consumidor.\n\n  \n\nEscolaridade Mínima: Ensino Médio (2º Grau)",
+   "tags": [],
+   "external_id": null,
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio",
+    "estagio_comercial_atendimento"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 95,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "também: Estágio Comercial e Atendimento (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: atendimento, organizacao, comunicacao (+9)",
+    "publicada há ≤7 dias (+5)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [
+    "crm"
+   ],
+   "id": "f95f02043f6d7a4f",
+   "age_days": 2
   },
   {
    "source": "indeed",
@@ -172,6 +288,85 @@
    ],
    "id": "ba05787be116245b",
    "age_days": 33
+  },
+  {
+   "source": "linkedin",
+   "title": "Jovem Aprendiz - TI",
+   "company": "Unifacisa Centro Universitário",
+   "url": "https://br.linkedin.com/jobs/view/jovem-aprendiz-ti-at-unifacisa-centro-universit%C3%A1rio-4490473701",
+   "location": "Campina Grande, PB",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-17",
+   "description": "Nível de experiência (LinkedIn): Não aplicável. Descrição Auxiliar nas atividades de infraestrutura e suporte de Tecnologia da Informação, prestando apoio à equipe nos atendimentos aos usuários, organização e manutenção de equipamentos, instalação de softwares e acompanhamento das demandas técnicas, contribuindo para o funcionamento adequado dos recursos tecnológicos da instituição. Responsabilidades e atribuições Auxiliar no atendimento e suporte técnico aos colaboradores e alunos, prestando orientações básicas sobre o uso de equipamentos e sistemas; Apoiar na instalação, configuração e atualização de computadores, impressoras e demais periféricos; Auxiliar na preparação, organização e manutenção preventiva dos equipamentos de informática; Apoiar na identificação e resolução de problemas básicos de hardware e software; Auxiliar na organização e identificação de cabos, equipamentos e pontos de rede; Apoiar no controle de inventário, empréstimos e movimentação de equipamentos de TI; Realizar registros e acompanhamentos de chamados técnicos; Auxiliar na organização de documentos, planilhas e controles internos do setor; Apoiar a equipe nas demais atividades relacionadas à infraestrutura e ao suporte de TI. Requisitos e qualificações Ensino médio concluído; Conhecimento básico em informática; Noções de pacote Office; Interesse em aprender sobre manutenção de computadores, redes e suporte técnico; Disponibilidade para cumprir a jornada de aprendizagem.",
+   "tags": [
+    "nivel:Não aplicável"
+   ],
+   "external_id": null,
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio",
+    "estagio_suporte_ti",
+    "estagio_administrativo"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 93,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "também: Estágio em Suporte e TI, Estágio Administrativo (+6)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: pacote office, atendimento, organizacao (+9)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "2175a8b91624cdcf",
+   "age_days": 11
+  },
+  {
+   "source": "indeed",
+   "title": "Aprendiz Administrativo (Setor Logística)",
+   "company": "Aurora Coop",
+   "url": "https://br.indeed.com/viewjob?jk=6c0343a3e092b7d2",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-17",
+   "description": "O **Aprendiz de Logística** irá acompanhar e apoiar as atividades operacionais e administrativas da área logística, contribuindo para o controle de estoque, conferência de documentos, lançamento de informações em sistemas, organização de arquivos, acompanhamento de movimentações de mercadorias e suporte às rotinas de recebimento, armazenagem e expedição de produtos. Atuará em conformidade com os procedimentos internos, desenvolvendo conhecimentos práticos sobre a cadeia logística e os processos da empresa.\n\n  \n  \n  \n**Responsabilidades e atribuições**  \n\n* Auxiliar nas rotinas administrativas e operacionais da área de Logística;\n* Realizar atualização de planilhas, relatórios e controles da área;\n* Apoiar o acompanhamento de indicadores logísticos e registros operacionais;\n* Auxiliar na emissão, organização e arquivamento de documentos logísticos;\n* Auxiliar no controle de entrada e saída de materiais;\n* Prestar suporte às equipes de transporte, armazenagem e distribuição;\n* Contribuir para a organização do ambiente de trabalho, seguindo os padrões de qualidade, segurança e boas práticas da empresa;\n* Participar dos treinamentos e atividades de desenvolvimento do Programa de Aprendizagem.\n\n  \n  \n  \n  \n**Requisitos e qualificações**  \n\n* Ensino Médio cursando/concluído;\n* Disponibilidade para atuar no período da manhã/tarde;\n* Residir em Campina Grande/PB;\n* Conhecimento em pacote office será considerado um diferencial;\n* Desejo de cooperar.\n\n  \n**Informações adicionais**\n\nLocal de Trabalho: Av. João Wallig, 1285 - Distrito Industrial (Sala Aurora - Galpão 06)  \nHorário: 08:00 às 12:00 / 13:00 às 17:00\n\nNa Aurora Coop você receberá os **benefícios** de:\n\n* Plano Odontológico\n* Seguro de Vida\n* Participação por Resultados - PPR\n* Vale Transporte\n* Vale Alimentação (Prêmio assiduidade)\n\nJuntos, somamos mais de **50 mil colaboradores** em unidades de Norte a Sul do Brasil, com culturas, etnias e idiomas diferentes, mas todos temos o mesmo propósito. Conquistamos o mercado brasileiro e mundial levando do campo à mesa dos consumidores alimentos de excelência. Nos orgulhamos de sermos referência mundial na tecnologia e processamento de carnes com uma trajetória de mais de 50 anos. Com a força da cooperação transformamos o mundo.\n\nVamos juntos?",
+   "tags": [],
+   "external_id": "gupy:12895173",
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo",
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 92,
+   "reasons": [
+    "Estágio Administrativo (+30)",
+    "prioridade da categoria (+8)",
+    "também: Estágio Geral em Escritório (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: pacote office, organizacao (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "11e6ecc2fabaf8de",
+   "age_days": 11
   },
   {
    "source": "indeed",
@@ -219,6 +414,84 @@
   },
   {
    "source": "linkedin",
+   "title": "Estagiário Comercial",
+   "company": "Grupo Parvi",
+   "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-comercial-at-grupo-parvi-4492060651",
+   "location": "Campina Grande, PB",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-18",
+   "description": "Nível de experiência (LinkedIn): Não aplicável. DESCRIÇÃO Responsabilidades Auxiliar na prospecção de novos clientes; Participar de reuniões de equipe e treinamentos comerciais Apoiar na elaboração de propostas comerciais e apresentações Realizar follow-up com cliente potencial Contribuir para o desenvolvimento de estratégia de vendas Atendimento ao cliente por multi canais, telefone e canais digitais. Requisitos Cursando técnico ou bacharelado em Administração, Gestão Comercial, Processos Gerenciais, Gestão de Recursos Humanos, Gestão Financeira, Ciências Contábeis, Logística, Marketing ou áreas correlatas; Conhecimento básico em técnicas de vendas e negociação Proatividade e interesse na área comercial Habilidade de comunicação e negociação; Local de trabalho: Campina Grande, PB Regime de contratação de tipo: Estágio Jornada: Período Integral Área e especialização profissional: Comercial, Vendas - Atendimento Nível hierárquico: Estagiário REQUISITOS Escolaridade Mínima: Ensino Superior",
+   "tags": [
+    "nivel:Não aplicável"
+   ],
+   "external_id": null,
+   "category": "estagio_comercial_atendimento",
+   "categories": [
+    "estagio_comercial_atendimento",
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 89,
+   "reasons": [
+    "Estágio Comercial e Atendimento (+30)",
+    "prioridade da categoria (+5)",
+    "também: Estágio Geral em Escritório (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: atendimento, comunicacao (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "5296a34eb7b916f4",
+   "age_days": 10
+  },
+  {
+   "source": "linkedin",
+   "title": "ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA (PCD)",
+   "company": "Grupo Gotemburgo",
+   "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-vaga-exclusiva-para-pessoas-com-defici%C3%AAncia-pcd-at-gotemburgo-concession%C3%A1ria-volvo-caminh%C3%B5es-%C3%B4nibus-e-equipamentos-de-constru%C3%A7%C3%A3o-4492763375",
+   "location": "Campina Grande, PB",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-20",
+   "description": "Nível de experiência (LinkedIn): Não aplicável. VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA (PCD) Estamos em busca de um(a) profissional organizado(a), proativo(a) e comprometido(a) para integrar nossa equipe, atuando no suporte às rotinas administrativas e operacionais, com foco no controle de faturamento, gestão de processos e análise de indicadores. 🎯 Principais responsabilidades Controle do faturamento diário e análise de indicadores de desempenho; Suporte às reuniões e às demandas da gestão; Realização de apontamentos e atualização de sistemas (GDS, Ticket Log, Uber, entre outros); Controle e acompanhamento da frota própria e locada, incluindo IPVA, emplacamentos e faturas; Realização de compras e controle de materiais, ferramentas e brindes; Agendamento de clientes e serviços; Organização e gestão de arquivos e documentos físicos e digitais; Solicitação, análise e acompanhamento de orçamentos; Emissão de adiantamentos e elaboração de Relatórios de Despesas (RDVs). 📌 Requisitos Ensino médio completo Desejável formação técnica ou superior em Administração, Ciências Contábeis ou áreas correlatas; Conhecimento intermediário em Pacote Office; Conhecimento em rotinas contábeis e administrativas; Organização, atenção aos detalhes e boa capacidade analítica; Proatividade e facilidade para trabalhar em equipe. ⏰ Jornada de trabalho Segunda a sexta-feira, das 7h30 às 17h18 🌟 Venha fazer parte do nosso time! Se você gosta de desafios, tem perfil analítico, é organizado(a) e busca uma oportunidade para desenvolver suas habilidades na área administrativa e operacional, queremos conhecer você!",
+   "tags": [
+    "nivel:Não aplicável"
+   ],
+   "external_id": null,
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 89,
+   "reasons": [
+    "Estágio Administrativo (+30)",
+    "prioridade da categoria (+8)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: pacote office, organizacao (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "4f1bb895f087136f",
+   "age_days": 8
+  },
+  {
+   "source": "linkedin",
    "title": "Atendente de Telemarketing -  Vagas Meio Período e vagas noturnas - Campina Grande/PB - AeC",
    "company": "AeC",
    "url": "https://br.linkedin.com/jobs/view/atendente-de-telemarketing-%C2%A0-vagas-meio-per%C3%ADodo-e-vagas-noturnas-campina-grande-pb-aec-at-aec-4493683274",
@@ -258,6 +531,416 @@
   },
   {
    "source": "indeed",
+   "title": "Jovem Aprendiz | Campina Grande-PB",
+   "company": "Vagas Grupo Digna",
+   "url": "https://br.indeed.com/viewjob?jk=bf2996a97e7a6042",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-16",
+   "description": "Se você tem entre **18 e 22 anos**, a vaga de **Jovem Aprendiz** aqui é a sua porta de entrada para aprender de verdade, ganhar experiência prática e construir uma carreira.\n\nA gente não busca quem já sabe tudo, busca quem tem **vontade de aprender, garra para crescer** e sede de evoluir com a gente!\n\nTem vontade de evoluir e aprender coisas novas?\n\n**Seja nosso próximo Jovem Aprendiz!**\n\n  \n  \n  \n  \n**Responsabilidades e atribuições**\n\n**Como será sua rotina de trabalho?**\n\n* Apoiar nas rotinas administrativas da empresa;\n* Prestar suporte às áreas internas, conforme necessidade;\n* Contribuir para a organização do ambiente de trabalho.\n\n **Requisitos e qualificações**\n\n**O que esperamos de vocês?**\n\n* Possuir entre 18 e 22 anos;\n* Residir em Campina Grande - PB;\n* Possuir ensino médio completo;\n* Possuir facilidade de comunicação e atendimento ao cliente;\n* Possuir agilidade e senso de urgência.\n\n  \n**Informações adicionais**\n\n**Jornada:**\n\n* 30 horas semanais, de segunda à sexta-feira.\n\n**O que você encontra ao fazer parte do Grupo Digna:**\n\n* Bolsa auxílio;\n* Programa de benefícios Digna — plano, parcerias exclusivas, telemedicina, Leveduca e seguro de vida, tudo pensado para cuidar de você e da sua família.\n* Wellhub (Gympass) — acesso a academias, estúdios e apps de bem-estar, para manter o corpo em movimento.\n* Plataforma de Saúde Mental — apoio profissional para cuidar da sua mente com o mesmo cuidado que você dedica ao trabalho.\n\n**Além disso, no Digna você tem acesso a:**\n\n* Folga de aniversário — celebramos a sua vida com um dia todinho seu para descansar e aproveitar como quiser.\n* Universidade Corporativa — capacitação contínua para acelerar o seu desenvolvimento e impulsionar a sua carreira.\n* Incentivo acadêmico — apoio financeiro para você investir nos seus estudos e continuar evoluindo profissionalmente.\n* Programas de saúde, proteção e bem-estar — cuidados integrais para a sua mente, corpo e segurança, garantindo a sua qualidade de vida.\n\n**Somos movidos pelo propósito de** **cuidar de pessoas e celebrar a vida****, e é isso que nos une como time. Cada colaborador do Grupo Digna carrega em si a força do acolhimento, da empatia e da dedicação em fazer a diferença todos os dias.**",
+   "tags": [],
+   "external_id": "gupy:12899813",
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 87,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: atendimento, organizacao, comunicacao (+9)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "f29d57f6bb94e1b5",
+   "age_days": 12
+  },
+  {
+   "source": "indeed",
+   "title": "Estágio em Comunicação Social, Jornalismo ou Arte e Mídia - MCTI /PB",
+   "company": "Água Céu Azul",
+   "url": "https://br.indeed.com/viewjob?jk=130d4d863a784f7c",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-13",
+   "description": "Descrição da Vaga\n\nEstudante com boa capacidade de redação, criatividade, iniciativa e interesse em comunicação institucional e divulgação científica, com conhecimentos e habilidades em:\n\n- Produção e revisão de textos para sites institucionais e redes sociais;\n\n- Fotografia com câmera profissional e smartphone;\n\n- Gravação e edição de vídeos por meio de aplicativos para celular;\n\n- Diagramação de jornais, revistas e publicações institucionais;\n\n- Produção de conteúdo e cobertura jornalística, fotográfica e audiovisual de eventos.\n\n\\*\\*Diferenciais:\\*\\*\n\n- Ter cursado disciplinas relacionadas a Projeto Gráfico em Jornalismo, Laboratório de Produção Gráfica e Digital, Jornalismo Digital, Fotojornalismo ou áreas similares, com aprovação e nota superior a 7,0;\n\n- Conhecimentos ou experiência em cerimonial e protocolo de eventos institucionais;\n\n- Familiaridade com ferramentas de edição gráfica e audiovisual.\n\n\\*\\*Competências desejáveis:\\*\\* Boa comunicação, domínio da língua portuguesa, organização, proatividade, criatividade, responsabilidade e capacidade de trabalhar em equipe e cumprir prazos.\n\n\\*\\*Objetivo do estágio:\\*\\*\n\nProporcionar experiência prática em comunicação institucional e divulgação científica, envolvendo produção jornalística, conteúdo para mídias digitais, fotografia, audiovisual, diagramação e cobertura de eventos, contribuindo para a divulgação das atividades de pesquisa e das ações desenvolvidas pelo INSA/MCTI.\"\n\nRequisitos\n\nFormação: Ensino Superior Cursando\n\nCurso: Comunicação Social, Jornalismo ou Arte e Mídia\n\nHorário:\n\n30 Horas semanais\n\nHorário a combinar\n\nRegime de Contratação:\n\nEstágio\n\nÁrea de Atuação:\n\nA combinar\n\nBolsa:\n\nR$ 1.508,00\n\nAuxílio Transporte:\n\nR$ 13,40\n\nPagamento: R$1.508,00 por mês\n\nLocal do trabalho: Presencial",
+   "tags": [
+    "estagio"
+   ],
+   "external_id": null,
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 84,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: organizacao, comunicacao (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "88772c2ec4fb1758",
+   "age_days": 15
+  },
+  {
+   "source": "gupy",
+   "title": "Auxiliar de Coordenação Pedagógica - ISO Colégio e Cursos Campina Grande",
+   "company": "Iso Colégio e Cursos",
+   "url": "https://iso.gupy.io/job/eyJqb2JJZCI6MTI5MDE5MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-17",
+   "description": "Nossa missão é formar pessoas para um mundo em constante transformação, promovendo felicidade, desenvolvimento humano, excelência acadêmica e impactando positivamente a sociedade.Está posição atuará no Ensino Médio.Responsabilidades e atribuiçõesO que você vai fazer nesta posição?Apoio ao Planejamento Pedagógico: Auxiliar a coordenação na elaboração e organização do planejamento pedagógico, contribuindo com a preparação de materiais e cronogramas de atividades.Suporte às Reuniões e Eventos: Organizar a agenda da coordenação pedagógica e apoiar na realização de reuniões e eventos, como encontros com pais e reuniões pedagógicas.Gestão de Documentação Escolar: Acompanhar e manter atualizados os registros e documentos acadêmicos, como listas de presença, planos de aula e relatórios pedagógicos.Acompanhamento de Desempenho dos Alunos: Auxiliar no monitoramento de indicadores de desempenho dos alunos, realizando levantamentos de notas, frequência e outras métricas solicitadas pela coordenação.Comunicação com Pais e Alunos: Facilitar a comunicação entre a coordenação, alunos e familiares, garantindo que informações importantes sejam transmitidas e respondendo a dúvidas e solicitações conforme orientação.Mediação de Conflitos Menores: Auxiliar na resolução de pequenas questões ou conflitos entre alunos, professores ou pais, encaminhando situações mais complexas para a coordenação.Controle de Materiais e Recursos Pedagógicos: Gerenciar o estoque e a distribuição de materiais didáticos, assegurando que professores e alunos tenham acesso aos recursos necessários.Acompanhamento de Projetos Pedagógicos: Colaborar na implementação de projetos e programas pedagógicos, apoiando a coordenação no planejamento e execução das atividades.Auxílio em Processos Administrativos: Contribuir com tarefas administrativas que facilitam a rotina da coordenação, como organização de horários de professores, gestão de substituições e acompanhamento de cronogramas.Requisitos e qualificaçõesFormação Acadêmica:Ensino superior completo ou em andamento em Pedagogia ou Licencitura.Experiência anterior:Experiência em funções de suporte pedagógico, como monitoria ou outras atividades educacionais, é desejável.Conhecimento de processos pedagógicos:Familiaridade com rotinas e processos pedagógicos, como planejamento de aulas, acompanhamento de desempenho e atividades de formação continuada.Habilidades de comunicação:Excelente comunicação oral e escrita, com capacidade para interagir de forma eficiente com alunos, professores e pais.Organização e gestão de tempo:Competência em gerenciar múltiplas tarefas, manter registros organizados e cumprir prazos.Domínio de ferramentas de informática:Conhecimento em ferramentas do pacote Office (Word, Excel, PowerPoint) e sistemas de gestão escolar.Flexibilidade e adaptação:Disponibilidade para se adaptar a diferentes tarefas e colaborar com a equipe em eventos e atividades fora da rotina.Informações adicionaisPLR Vendas: Participação nos Lucros e Resultados baseada nas metas da unidade.Plano de Saúde: Auxílio para o titular do plano de saúde Unimed BH. Dependentes podem ser incluídos com custo integral.Vale Transporte: Desconto de até 6% no salário base para cobrir o transporte entre casa e trabalho.Day Off de Aniversário: Folga no mês de aniversário, alinhada com o gestor.Bolsa Escolar para Filhos: Desconto nas mensalidades em escolas do grupo para filhos de colaboradores, conforme regras específicas.Clube Salta +Benefícios: Descontos em lojas, restaurantes, saúde e outros serviços, com acesso via portal exclusivo para colaboradores.",
+   "tags": [],
+   "external_id": "gupy:12901903",
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo",
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 83,
+   "reasons": [
+    "Estágio Administrativo (+12)",
+    "prioridade da categoria (+8)",
+    "também: Estágio Geral em Escritório (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: excel, pacote office, word, organizacao, comunicacao (+15)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [
+    "excel"
+   ],
+   "id": "a194cc689606ed1a",
+   "age_days": 11
+  },
+  {
+   "source": "indeed",
+   "title": "ESTAGIÁRIO NA ÁREA DE CONTROLADORIA - Sem experiência (Redecompras)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=b6d44c7c2ce93ffd",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-18",
+   "description": "Supermercado busca profissional Estagiário na área de Controladoria em Campina Grande.\n\nA RedeCompras é uma rede brasileira de supermercados fundada em 1991, com sede em Campina Grande, na Paraíba. De origem familiar, atua no comércio varejista de alimentos, bebidas, produtos de higiene, limpeza e utilidades domésticas. Oferece serviços de açougue, padaria, hortifrúti e compras online, com opções de entrega.\n\n**Responsabilidades:**\n\nApoiar a organização e a conferência de informações administrativas e financeiras. Auxiliar na elaboração e atualização de relatórios internos e controles da área. Dar suporte ao acompanhamento de documentos, registros e prazos relacionados às rotinas da controladoria. Colaborar com a equipe na análise de dados e na preparação de informações para tomada de decisão.\n\nAtuações anteriores em Estagiário em Finanças, Estagiário de Contabilidade, Estagiário de Auditoria ou Estagiário em Análise Financeira podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino superior em andamento Sem experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Auxílio Educação |Plano de Carreira |Vale Transporte\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Estágio - Presencial.\n* Período: Meio Período\n* Jornada: A combinar",
+   "tags": [
+    "estagio"
+   ],
+   "external_id": null,
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 81,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: organizacao (+3)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [
+    "estagiario na area de controladoria|jobbol"
+   ],
+   "skills": [],
+   "id": "cc86cc775a1dc700",
+   "age_days": 10
+  },
+  {
+   "source": "indeed",
+   "title": "Jovem Aprendiz | DMPB",
+   "company": "Damásio Motopeças",
+   "url": "https://br.indeed.com/viewjob?jk=742a39a3b0df4e82",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-09",
+   "description": "Mais do que preencher uma posição, queremos encontrar pessoas que desejam construir uma carreira de verdade. Aqui, você terá acesso a desafios reais, trilhas de desenvolvimento e um ambiente que reconhece e valoriza a entrega de cada colaborador.\n\nNossa cultura é guiada pelo **Jeito Damásio de Ser:** foco em resultados, foco no cliente, autonomia com responsabilidade, simplicidade e agilidade, melhoria contínua, compromisso coletivo e autodesenvolvimento. São os valores que orientam o nosso dia a dia e o jeito como crescemos juntos.\n\nBuscamos profissionais que se identifiquem com esses valores, queiram evoluir e contribuir para o crescimento de um grupo com 59 anos de história. Candidate-se e venha fazer parte do nosso time!\n\n **Responsabilidades e atribuições**\n\n**ATIVIDADES**\n\n* Auxiliar as demandas da àrea no qual for destinado(a).\n\n  \n**Requisitos e qualificações**\n\n**REQUISITOS**\n\n* Cursando o Ensino Médio;\n* Idade entre 16 à 24 anos;\n* Vontade de aprender;\n* Organizado;\n* Comunicativo.\n\n  \n**Informações adicionais**\n\n***HORÁRIO***\n\n* Carga horária de 20 horas semanais.\n\n***BENEFÍCIOS***\n\n* Vale Transporte\n* Refeição no Local da Empresa\n* Oportunidades de crescimento e Trilha de carreira\n\n**Estamos no ramo de distribuição de motopeças há mais de 55 anos, atualmente presente em todo o país através de nossos representantes e em 13 estados brasileiros com nossas distribuidoras. Nosso foco é incentivar nossos colaboradores dando a oportunidade de trilhar sua carreira e crescer através do protagonismo e visão de negócio.**\n-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n  \n  \n  \n  \n  \n  \n  \n\n**Seja protagonista de sua história e venha fazer parte de uma equipe vencedora!**\n----------------------------------------------------------------------------------",
+   "tags": [],
+   "external_id": "gupy:12812022",
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 78,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "23a7ca832750dc6d",
+   "age_days": 19
+  },
+  {
+   "source": "indeed",
+   "title": "Jovem Aprendiz",
+   "company": "Banco do Brasil",
+   "url": "https://br.indeed.com/viewjob?jk=c34e1d0021edc975",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-19",
+   "description": "***busco um*** emprego\\_ **como jovem** *aprendiz* **para realizar novas experiências** \\_\n\nPagamento: R$1.621,00 - R$1.821,00 por mês\n\nBenefícios:\n\n* Vale-alimentação\n* Vale-transporte\n\nLocal do trabalho: Presencial",
+   "tags": [],
+   "external_id": null,
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 78,
+   "reasons": [
+    "Estágio Geral em Escritório (+30)",
+    "prioridade da categoria (+3)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "2971f542454f4fdf",
+   "age_days": 9
+  },
+  {
+   "source": "gupy",
+   "title": "Assistente Contábil | Campina Grande - PB",
+   "company": "Vagas Grupo Digna",
+   "url": "https://sejadigna.gupy.io/job/eyJqb2JJZCI6MTI4NTgwNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-09",
+   "description": "Como Assistente Contábil, você irá prestar suporte às rotinas contábeis da empresa, auxiliando na classificação, conciliação e análise de lançamentos contábeis, garantindo a organização, a integridade e a confiabilidade das informações utilizadas na elaboração das demonstrações financeiras e no fechamento contábil mensal.Responsabilidades e atribuiçõesRealizar lançamentos contábeis e auxiliar na classificação de documentos e movimentações financeiras.Efetuar conciliações de contas patrimoniais e de resultado.Apoiar o fechamento contábil mensal, garantindo o cumprimento dos prazos estabelecidos.Conferir documentos fiscais, financeiros e contábeis, verificando sua consistência.Auxiliar na elaboração de balancetes, balanços patrimoniais, DRE e demais relatórios contábeis.Realizar análises de saldos contábeis e identificar divergências para correção.Apoiar a apuração e a conferência de provisões, depreciações, amortizações e outras rotinas contábeis.Organizar e manter atualizados os arquivos e documentos comprobatórios dos lançamentos.Atender às solicitações de informações de auditorias internas e externas.Apoiar a integração das informações entre os setores Contábil, Fiscal, Financeiro e Controladoria.Utilizar o sistema ERP, como o Protheus, para execução e acompanhamento das rotinas contábeis.Contribuir para a melhoria contínua dos processos, buscando reduzir inconsistências e retrabalhos.Requisitos e qualificaçõesEnsino superior em andamento ou completo em Ciências Contábeis.Conhecimento básico ou intermediário em contabilidade geral.Conhecimento em conciliação contábil, lançamentos e análise de contas.Conhecimento em Excel e sistemas ERP.Organização, atenção aos detalhes, responsabilidade e cumprimento de prazos.Boa comunicação e capacidade de trabalhar em equipe.Informações adicionaisJornada:44 horas semanais, de segunda a sexta-feira.O que oferecemos de bom? :)🛒 Vale alimentação — mais tranquilidade no seu orçamento do dia a dia.💙 Programa de benefícios Digna — plano, parcerias exclusivas, telemedicina, Leveduca e seguro de vida, tudo pensado para cuidar de você e da sua família.🦷 Assistência odontológica (opcional) — cuidado com o seu sorriso, do jeito que for melhor para você.🏥 Plano de saúde (opcional) — mais segurança para você e quem você ama.🏋🏻‍♀️ Wellhub (Gympass) — acesso a academias, estúdios e apps de bem-estar, para manter o corpo em movimento.🧘🏻‍♀️ Plataforma de Saúde Mental — apoio profissional para cuidar da sua mente com o mesmo cuidado que você dedica ao trabalho.",
+   "tags": [],
+   "external_id": "gupy:12858063",
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 74,
+   "reasons": [
+    "Estágio Administrativo (+12)",
+    "prioridade da categoria (+8)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: excel, organizacao, comunicacao (+9)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [
+    "excel",
+    "totvs",
+    "erp"
+   ],
+   "id": "9137689592c56d45",
+   "age_days": 19
+  },
+  {
+   "source": "gupy",
+   "title": "ASSISTENTE DE RH (RECRUTADOR) CAMPINA GRANDE PB",
+   "company": "Redepharma",
+   "url": "https://redepharma.gupy.io/job/eyJqb2JJZCI6MTI5MDAzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-16",
+   "description": "Estamos em busca de um(a) Recrutador(a) apaixonado(a) por conectar pessoas e oportunidades! Se você é uma pessoa comunicativa, organizada e gosta de trabalhar em um ambiente dinâmico, esta vaga é para você.O(a) profissional será responsável por conduzir processos seletivos de ponta a ponta, garantindo uma experiência positiva para candidatos e gestores, além de contribuir para o fortalecimento da marca empregadora da empresa.Somos a Redepharma, uma empresa que acredita no potencial do nosso povo, com mais de 100 unidades estrategicamente posicionadas nos estados da Paraíba, Pernambuco e Rio Grande do Norte, sendo assim, a maior rede de Farmácias que mais cresce no Nordeste. Vamos nos conhecer um pouco mais!https://www.redepharma.com.br/a-redepharma@redepharmaResponsabilidades e atribuiçõesConduzir processos de recrutamento e seleção de diferentes níveis (operacional, técnico e/ou estratégico);Elaborar e divulgar descrições de vagas nas plataformas de recrutamento (incluindo a Gupy);Realizar triagem de currículos, entrevistas e dinâmicas;Apoiar gestores na definição de perfis e estratégias de atração de talentos;Garantir uma comunicação clara e ágil com os candidatos durante todo o processo;Manter atualizados os indicadores de recrutamento e propor melhorias contínuas.Requisitos e qualificaçõesFormação completa ou em andamento em Psicologia, Recursos Humanos, Administração ou áreas correlatas;Experiência prévia com recrutamento e seleção (diferencial: uso da plataforma Gupy ou outras ATS);Conhecimento de técnicas de entrevista por competências;Boa comunicação verbal e escrita;Organização e capacidade de gerenciar múltiplos processos simultaneamente.Informações adicionaisSalário compatível com o mercado;Benefícios competitivos (Ticket alimentação, Planos de saúde e odontológico, Gympass, Aconselhamento Jurídico, Escuta Psicológica)",
+   "tags": [],
+   "external_id": "gupy:12900318",
+   "category": "estagio_rh",
+   "categories": [
+    "estagio_rh"
+   ],
+   "seniority": "junior",
+   "matched_city": "Campina Grande",
+   "score": 69,
+   "reasons": [
+    "Estágio em Recursos Humanos (RH) (+12)",
+    "prioridade da categoria (+6)",
+    "júnior/estágio (+25)",
+    "Campina Grande (+20)",
+    "skills: organizacao, comunicacao (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "d65ffe87901ddb6a",
+   "age_days": 12
+  },
+  {
+   "source": "gupy",
+   "title": "Banco de Talentos - Inspetor de Qualidade - Mixing Center - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI4MzU5NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-16",
+   "description": "Você é daquelas pessoas que gosta de jogar junto, ficar por dentro das inovações, solucionar problemas e aprender fazendo?Na Alpargatas, com responsabilidade socioambiental e visão de futuro, levamos soluções únicas a uma escala global. Por isso, buscamos pessoas que encaram os desafios de uma forma simples, leve e direto ao ponto. Promovemos um ambiente de muita colaboração e que tenha como premissa o respeito entre todas as pessoas. Diversidade, Equidade e Inclusão aqui na Alpa é inegociável. Nós respeitamos e valorizamos as diferenças, por isso, independente de idade, identidade de gênero, raça, etnia, orientação sexual, origem nacional ou deficiência, convidamos você a fazer parte da nossa jornada.  Se você se identifica com nosso jeito de ser e tem garra pra fazer acontecer todos os dias junto com a gente, vem fazer parte do nosso time de QUALIDADE!Responsabilidades e atribuições\nRealizar inspeções de qualidade nas diversas áreas, visando promover a análise e correção de situações de não conformidade existente no processo;Registrar ocorrências nos turnos de trabalho, visando dar subsídios para o novo turno que se inicia;Realizar inspeções de qualidade nos diversos turnos de trabalho, através de amostragem, verificando as não conformidades encontradas no processo, por meio da utilizando de formulário, e auditoria de CD nos lotes que já foram acabados;Orientar os operadores que realizam o processo de montagem de sandálias nas diversas linhas, visando diminuir as não-conformidades nos produtos fabricados;Enviar para o controle de qualidade, os formulários das inspeções realizadas, visando à consolidação dos dados para análise e ações corretivas dos diversos grupos de trabalho;Zelar pelas condições de limpeza, organização e conservação, bem como no uso adequado e seguro dos equipamentos da sua área de trabalho;Zelar pela segurança, saúde e meio ambiente, utilizando-se dos equipamentos de proteção individual, seguindo normas e procedimentos adotados pela companhia;\n\nRequisitos e qualificaçõesEnsino Superior Completo ou Cursando (Química, Engenharia, Administração);No mínimo 12 meses de trabalho na Alpargatas para público interno ou 1 ano no cargo Atual;Conhecimento no Pacote Office (Excel, Power Point, Word)Excel Intermediário a avançado;Vivência mínima de 6 meses na função.Disponibilidade para trabalhar nos 3 turnosInformações adicionaisBenefíciosAqui na Alpa, nos preocupamos com a saúde e o bem-estar das nossas pessoas e, por isso, esperamos que você tenha tudo o que precisa para ter uma experiência incrível junto com a gente. Confira os nossos benefícios:Plano de SaúdePlano OdontológicoRestaurante na FábricaVale Transporte ou FretadoPrevidência PrivadaSeguro de Vida em GrupoPrograma de Participação nos Resultados Desconto em Produtos HavaianasWellhubBrinde de AniversárioAtendimento Psicológico e Nutricional via AplicativoPrograma Cegonha para Mães e Pais que estão \"grávidos\" com Kit para Bebê e Lanche Diário para as GestantesAuxílio FuneralBrinde de AniversárioCesta de NatalCartão Farmácia",
+   "tags": [],
+   "external_id": "gupy:12835952",
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo"
+   ],
+   "seniority": "unknown",
+   "matched_city": "Campina Grande",
+   "score": 57,
+   "reasons": [
+    "Estágio Administrativo (+12)",
+    "prioridade da categoria (+8)",
+    "Campina Grande (+20)",
+    "skills: excel, pacote office, word, organizacao (+12)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [
+    "excel"
+   ],
+   "id": "3986ed1f097f0e11",
+   "age_days": 12
+  },
+  {
+   "source": "indeed",
+   "title": "OPERADOR DE CAIXA - TODA OBRA",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=9c119eda0d36dcb5",
+   "location": "Campina Grande, PB, BR",
+   "city": "Campina Grande",
+   "state": "PB",
+   "remote": false,
+   "workplace": "unknown",
+   "date_posted": "2026-11-19",
+   "description": "**OPORTUNIDADE - CAMPINA GRANDE PB**\n\n**EMPRESA:** Toda Obra\n\n**VAGA:** Operador de caixa\n\n**HORÁRIO:** 7:30h às 18:30h - 44h semanais\n\n**SALÁRIO:** Salário base + 7% + Vale alimentação\n\n**PRINCIPAIS RESPONSABILIDADES:** Garantir a excelência na finalização das compras com precisão e segurança, proporcionar um atendimento acolhedor e atuar preventivamente na identificação de erros e oportunidades de vendas complementares de forma ética.\n\n* **Operação e controle de caixa:** Realizar abertura, operação, conferência (incluindo fundo de troco) e fechamento; processar pagamentos (dinheiro, Pix, cartões); emitir documentos fiscais; e realizar sangrias apenas com autorização.\n* **Conferência de produtos e prevenção de erros:** Conferir códigos, descrições, quantidades, valores e unidades de comercialização; verificar aplicação de descontos; e evitar duplicidades ou omissões.\n* **Segurança financeira e prevenção de perdas:** Cumprir protocolos de segurança; identificar indícios de fraudes ou cédulas suspeitas; não liberar vendas com pagamentos pendentes; e preservar o sigilo de senhas e acessos individuais.\n* **Organização e disciplina:** Manter o espaço de trabalho limpo; organizar dinheiro e comprovantes; e manter a concentração e pontualidade, especialmente em períodos de grande fluxo.\n* **Atendimento e experiência do cliente:** Recepcionar clientes com simpatia; manter postura profissional e inteligência emocional diante de situações difíceis; e esclarecer dúvidas de pagamento.\n* **Vendas complementares e fidelização:** Conhecer promoções da loja; recomendar produtos complementares de maneira persuasiva e não invasiva; e encaminhar dúvidas técnicas aos vendedores para aumentar o ticket médio.\n* **Comunicação e trabalho em equipe:** Manter comunicação clara com vendedores, estoque, financeiro e liderança; informar divergências; e contribuir para um ambiente colaborativo.\n* **Proteção de dados:** Preservar informações pessoais e financeiras dos clientes, evitando a exposição indevida de documentos e cadastros.\n\n**COMPETÊNCIAS TÉCNICAS:**\n\n* **Formação:** Ensino médio completo (preferencialmente) e facilidade para aprender novos sistemas. Cursos de operador de caixa, vendas ou rotinas financeiras são diferenciais.\n* **Experiência:** Desejável experiência com atendimento ao público ou operação de caixa no varejo (experiência em home centers ou lojas de materiais de construção é um diferencial).\n* **Sistemas e Ferramentas:** Operação de sistemas de ponto de venda (PDV), sistemas de gestão comercial e noções básicas de informática.\n* **Rotinas Financeiras e Operacionais:** Matemática básica aplicada a trocos e pagamentos, conciliação de caixa, emissão de documentos fiscais, conferência de produtos e noções de prevenção de perdas/fraudes.\n* **Vendas e Compliance:** Técnicas de atendimento e vendas consultivas, além de conhecimentos básicos de proteção de dados pessoais.\n\n**COMPETÊNCIAS COMPORTAMENTAIS:**\n\n* **Ética e Postura:** Honestidade, integridade, discrição, confidencialidade e apresentação pessoal cuidadosa.\n* **Foco e Execução:** Atenção rigorosa aos detalhes, concentração, precisão, agilidade com responsabilidade e organização.\n* **Relacionamento:** Simpatia, cordialidade, empatia, escuta ativa e comunicação acolhedora.\n* **Inteligência Emocional:** Autocontrole, paciência, tolerância à pressão e capacidade de solucionar problemas.\n* **Dinamismo:** Proatividade, iniciativa, adaptabilidade e facilidade de aprendizagem.\n* **Comprometimento:** Pontualidade, assiduidade, trabalho em equipe e respeito a normas, processos e hierarquias de autorização.",
+   "tags": [],
+   "external_id": null,
+   "category": "estagio_administrativo",
+   "categories": [
+    "estagio_administrativo"
+   ],
+   "seniority": "unknown",
+   "matched_city": "Campina Grande",
+   "score": 54,
+   "reasons": [
+    "Estágio Administrativo (+12)",
+    "prioridade da categoria (+8)",
+    "Campina Grande (+20)",
+    "skills: atendimento, organizacao, comunicacao (+9)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "c98274f1b83ef4a0",
+   "age_days": 9
+  },
+  {
+   "source": "gupy",
+   "title": "ANALISTA DE ESTOQUE CAMPINA GRANDE PB",
+   "company": "Redepharma",
+   "url": "https://redepharma.gupy.io/job/eyJqb2JJZCI6MTI4NjYxMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-10",
+   "description": "Estamos em busca de um(a) Analista de Estoque comprometido(a), detalhista e com forte capacidade analítica para integrar nosso time.Se você gosta de trabalhar com números, processos e está em busca de novos desafios, queremos te conhecer!Somos a Redepharma, uma empresa que acredita no potencial do nosso povo, com mais de 100 unidades estrategicamente posicionadas nos estados da Paraíba, Pernambuco e Rio Grande do Norte, sendo assim, a maior rede de Farmácias que mais cresce no Nordeste. Vamos nos conhecer um pouco mais!https://www.redepharma.com.br/a-redepharma@redepharmaResponsabilidades e atribuiçõesInventários e Contagens: Planejar e executar contagens cíclicas, rotativas e inventários gerais (físicos e sistêmicos).Conciliação de Dados: Comparar o estoque físico com os saldos registrados no sistema ERP , investigando a origem de divergências.Análise de Processos: Auditar as etapas de recebimento, armazenagem, separação, expedição e movimentação de mercadorias. Identificação de Riscos: Mapear não conformidades, falhas de controle interno, quebras de estoque e produtos com prazo de validade vencido ou avariados. Relatórios e Planilhas: Elaborar relatórios gerenciais e dashboards com indicadores de acuracidade, perdas e planos de ação.Acompanhamento de Planos de Ação: Cobrar e acompanhar as áreas operacionais e de logística na correção das falhas apontadas nas auditorias. Conformidade Normativa: Verificar o cumprimento das políticas internas e metodologias de controle de riscos (como COSO)\n\nRequisitos e qualificações\nSuperior completo ou em andamento em Ciências Contábeis, Administração, Logística, Engenharia de Produção ou áreas correlatas. Vivência anterior com controle de estoques, inventários físicos ou auditoria interna/externa\nDomínio do Pacote Office (especialmente Excel avançado para cruzamento de dados e tabelas dinâmicas).\n\n\nNoções de controles internos e metodologias de auditoria.\n\nInformações adicionaisTicket alimentação + Planos de saúde e odontológico + Gympass + Aconselhamento Jurídico e Psicológico.",
+   "tags": [],
+   "external_id": "gupy:12866139",
+   "category": "estagio_geral_escritorio",
+   "categories": [
+    "estagio_geral_escritorio"
+   ],
+   "seniority": "unknown",
+   "matched_city": "Campina Grande",
+   "score": 46,
+   "reasons": [
+    "Estágio Geral em Escritório (+12)",
+    "prioridade da categoria (+3)",
+    "Campina Grande (+20)",
+    "skills: excel, pacote office (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [
+    "excel",
+    "erp"
+   ],
+   "id": "4a1425e5124a8089",
+   "age_days": 18
+  },
+  {
+   "source": "indeed",
    "title": "RECEPCIONISTA - Prata (Clínica BotoEsthetic)",
    "company": "Jobbol",
    "url": "https://br.indeed.com/viewjob?jk=779e71e9a9d9fc86",
@@ -290,10 +973,87 @@
    "skills": [],
    "id": "a96f6e4d3a86c916",
    "age_days": 11
+  },
+  {
+   "source": "gupy",
+   "title": "Banco de Talentos - Supervisor de Centro de Distribuição - Mixing Center - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTIyNjI1MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-16",
+   "description": "Você é daquelas pessoas que gosta de jogar junto, ficar por dentro das inovações, solucionar problemas e aprender fazendo?Na Alpargatas, com responsabilidade socioambiental e visão de futuro, levamos soluções únicas a uma escala global. Por isso, buscamos pessoas que encaram os desafios de uma forma simples, leve e direto ao ponto. Promovemos um ambiente de muita colaboração e que tenha como premissa o respeito entre todas as pessoas. Diversidade, Equidade e Inclusão aqui na Alpa é inegociável. Nós respeitamos e valorizamos as diferenças, por isso, independente de idade, identidade de gênero, raça, etnia, orientação sexual, origem nacional ou deficiência, convidamos você a fazer parte da nossa jornada.  Se você se identifica com nosso jeito de ser e tem garra pra fazer acontecer todos os dias junto com a gente, vem fazer parte do nosso time de Operação de CD!Responsabilidades e atribuições1. Gestão OperacionalGarantir o cumprimento do plano diário de Inbound, Outbound, Preparação, Conferência, Expedição e Transferências.Acompanhar produtividade, capacidade operacional e utilização dos recursos.Garantir o cumprimento das metas de volume, prazo e nível de serviço.Atuar rapidamente sobre desvios e gargalos operacionais.2. Gestão de PessoasLiderar e desenvolver líderes, encarregados e operadores.Realizar gestão de desempenho, feedbacks e desenvolvimento da equipe.Promover disciplina operacional, engajamento e cultura de alta performance.Dimensionar mão de obra conforme demanda e capacidade.3. SSMA — Segurança, Saúde e Meio AmbienteGarantir o cumprimento dos procedimentos e padrões de segurança.Atuar preventivamente na identificação e eliminação de riscos.Acompanhar OCS, incidentes, quase acidentes e auditorias.Fortalecer a cultura de segurança como prioridade operacional.4. Gestão de Indicadores — KPIs Acompanhar e atuar sobre indicadores como:PPH / ProdutividadeAbsenteísmoFaturamentoOTIF / nível de serviçoQualidadeTempo operacionalInventárioAcuracidadeCapacidade x DemandaPerformance por turno5. Qualidade e Excelência OperacionalGarantir execução conforme procedimentos e padrões.Identificar causas de desvios utilizando ferramentas como PDCA, 5 Porquês e Árvore de Causas.Liderar planos de ação e projetos de melhoria contínua.Buscar redução de perdas, retrabalho e desperdícios.6. Gestão de RecursosGarantir disponibilidade e utilização adequada de equipamentos, sistemas e infraestrutura.Controlar horas extras, produtividade e custos operacionais.Requisitos e qualificaçõesEnsino superior completo em Logística, Administração, Engenharia de Produção ou áreas correlatas.Pós-graduação/MBA em Gestão de Operações, Supply Chain ou Gestão de Pessoas será um diferencial.Experiência em operações logísticas e gestão de Centro de Distribuição.Vivência em Inbound, Outbound, armazenagem, expedição, inventário e distribuição.Experiência comprovada em gestão de equipes e liderança operacional.Vivência com gestão por indicadores e metas.Gestão de KPIs operacionais e produtividade.Excel intermediário/avançado e desejável conhecimento em Power BI.Sistemas de gestão/WMS e desejável conhecimento em SAP.Ferramentas de melhoria contínua: PDCA, 5 Porquês, Ishikawa, 5W2H e A3.Informações adicionaisBenefíciosAqui na Alpa, nos preocupamos com a saúde e o bem-estar das nossas pessoas e, por isso, esperamos que você tenha tudo o que precisa para ter uma experiência incrível junto com a gente. Confira os nossos benefícios:Plano de SaúdePlano OdontológicoVale Transporte ou FretadoSeguro de Vida em GrupoAuxílio FuneralRestaurante na FábricaPrevidência PrivadaPrograma de Participação nos Resultados Desconto em Produtos HavaianasWellhubAtendimento Psicológico e Nutricional via AplicativoPrograma Cegonha para Mães e Pais que estão \"grávidos\" com Kit para Bebê e Lanche Diário para as GestantesBrinde de AniversárioCesta de NatalCartão FarmáciaDay Off de Aniversário",
+   "tags": [],
+   "external_id": "gupy:12262529",
+   "category": "estagio_dados",
+   "categories": [
+    "estagio_dados"
+   ],
+   "seniority": "senior",
+   "matched_city": "Campina Grande",
+   "score": 20,
+   "reasons": [
+    "Estágio em Dados e BI (+12)",
+    "prioridade da categoria (+12)",
+    "sênior/liderança (-30)",
+    "Campina Grande (+20)",
+    "skills: excel, power bi (+6)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [
+    "powerbi",
+    "excel",
+    "sap",
+    "kpi"
+   ],
+   "id": "7a332a499fa25d98",
+   "age_days": 12
+  },
+  {
+   "source": "gupy",
+   "title": "Supervisor(a) de Serviços de Campo",
+   "company": "Brisanet",
+   "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI4MzAzMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "location": "Campina Grande, Paraíba",
+   "city": "Campina Grande",
+   "state": "Paraíba",
+   "remote": false,
+   "workplace": "onsite",
+   "date_posted": "2026-11-12",
+   "description": "Estamos à procura de um(a) Supervisor(a) de Serviços de Campo para desenvolver a equipe para que possam alcançar a produtividade e qualidade necessárias na gestão das equipes de serviços de campo. Monitorar volume de serviços de campo de cada região, garantindo a execução dentro dos SLAs definidos formando estratégias sempre que houver anomalias. Além de alinhar prioridades de serviços de campo com as áreas cliente da empresa.Se você é um profissional atencioso, que encanta seus clientes e possui senso de propriedade, a Brisanet é o seu lugar!Vamos velejar rumo ao futuro! #VemSerBrisanet 💙🧡Responsabilidades e atribuiçõesVivenciar a identidade organizacional do Grupo Brisanet;Garantir o cumprimento dos padrões, processos, rotinas e políticas do setor;Liderar e buscar o alinhamento de sua equipe por meio de acompanhamentos, treinamentos, feedbacks, delegação de atividades, resolução de conflitos, ações de motivação, avaliação de desempenho, solicitação de contratações, solicitação de remanejamento e/ou desligamento, aplicação de medidas disciplinares, dentre outras ações de gestão de pessoas;Atuar na disseminação e internalização da cultura organizacional junto à equipe (Negócio, Missão, Visão, Valores e Estratégia);Acompanhar e analisar os indicadores de resultados da área e definir ações de curto e médio prazo para melhoria das entregas;Buscar inovações e melhorias que gerem maior produtividade e performance no desempenho das atividades da área;Acompanhar processos de auditoria, quando necessário;Preparar e apresentar para a liderança relatórios de resultados, formulários, planilhas ou documentos, conforme solicitações;Participar da definição, quando solicitado, do planejamento estratégico e orçamentário da área;Participar ativamente das reuniões e compromissos da organização, quando solicitado;Utilizar os equipamentos de segurança individual e coletiva, quando necessário;Executar demais atividades correlatas ao cargo, segundo necessidades da área e direcionamento da liderança;Supervisionar a produtividade, conformidade e a qualidade dos procedimentos executados pelos seus liderados;Desenvolver a equipe para que possam alcançar a produtividade e qualidade necessárias na gestão das equipes de serviços de campo;Monitorar volume de serviços de campo de cada região, garantindo a execução dentro dos SLAs definidos formando estratégias sempre que houver anomalias;Alinhar prioridades de serviços de campo com as áreas cliente da empresa;Garantir a conformidade aos processos definidos pela área de Frotas;Avaliar as solicitações de insumos e pessoas feitas pelos liderados;Garantir a imparcialidade e assertividade nos cálculos de comissionamento e produtividade dos colaboradores.Requisitos e qualificaçõesEnsino médio completo;2 anos na área e ao menos 06 meses como líder;Informática Básica;Redes e Manutenção de computadores;Tecnologias e meios de transmissão de acesso / Cabos trançados e fibra óptica;Configuração de roteadores e repetidores de sinal;Cabeamento estruturado;Sistema de GPS;CNH \"B\" e Direção Defensiva.Será considerado um diferencial: Superior cursando;Disponibilidade para Viagens;Ferramentas Google (Planilhas, Documentos);Conhecimento Geográfico da cidade.Informações adicionaisCultura de trabalho que respeita e valoriza as pessoas;Eventos internos que abordam temas diversos;Meio colaborativo que valoriza o desenvolvimento pessoal e profissional;Ambiente horizontal e vertical, ou seja, você é o protagonista de sua carreira!;Alimentação (Sede via Refeitório e Filiais via Ifood);Plano de Saúde Coparticipativo;Plano Odontológico;Seguro de Vida;Auxílio Creche;Auxílio Dependente PCD;Empréstimo Consignado (após 6 meses);Descontos de até 50% nos serviços Brisanet de Internet e BrisaMusic;Wellhub (Gympass);Descontos em Instituições de Ensino Superior de até 60%.",
+   "tags": [],
+   "external_id": "gupy:12830336",
+   "category": "estagio_suporte_ti",
+   "categories": [
+    "estagio_suporte_ti"
+   ],
+   "seniority": "senior",
+   "matched_city": "Campina Grande",
+   "score": 15,
+   "reasons": [
+    "Estágio em Suporte e TI (+12)",
+    "prioridade da categoria (+10)",
+    "sênior/liderança (-30)",
+    "Campina Grande (+20)",
+    "skills: organizacao (+3)"
+   ],
+   "fit": null,
+   "fit_note": "",
+   "is_new": false,
+   "aliases": [],
+   "skills": [],
+   "id": "1f8e5fe4307ff243",
+   "age_days": 16
   }
  ],
- "total": 7,
- "new_count": 1,
+ "total": 27,
+ "new_count": 2,
  "categorias": {
   "estagio_ti_dev": {
    "nome": "Estágio em TI e Desenvolvimento",
@@ -350,23 +1110,23 @@
  ],
  "by_category": {
   "estagio_ti_dev": 0,
-  "estagio_dados": 0,
-  "estagio_suporte_ti": 1,
-  "estagio_administrativo": 2,
+  "estagio_dados": 1,
+  "estagio_suporte_ti": 4,
+  "estagio_administrativo": 9,
   "estagio_financeiro": 1,
-  "estagio_rh": 0,
-  "estagio_comercial_atendimento": 1,
+  "estagio_rh": 1,
+  "estagio_comercial_atendimento": 2,
   "estagio_marketing": 0,
-  "estagio_geral_escritorio": 2
+  "estagio_geral_escritorio": 9
  },
  "by_city": {
-  "Campina Grande": 7,
+  "Campina Grande": 27,
   "Remoto": 0
  },
  "source_counts": {
-  "gupy": 118,
-  "indeed": 185,
-  "linkedin": 115
+  "gupy": 237,
+  "indeed": 250,
+  "linkedin": 168
  },
  "errors": {},
  "ai_count": 0,
@@ -376,9 +1136,18 @@
     "chave": "excel",
     "nome": "Excel",
     "grupo": "Dados e BI",
-    "n": 3,
-    "pct": 42.9,
-    "n_regional": 3,
+    "n": 8,
+    "pct": 29.6,
+    "n_regional": 8,
+    "n_remoto": 0
+   },
+   {
+    "chave": "erp",
+    "nome": "ERP",
+    "grupo": "Corporativo",
+    "n": 2,
+    "pct": 7.4,
+    "n_regional": 2,
     "n_remoto": 0
    },
    {
@@ -386,7 +1155,25 @@
     "nome": "CRM",
     "grupo": "Corporativo",
     "n": 1,
-    "pct": 14.3,
+    "pct": 3.7,
+    "n_regional": 1,
+    "n_remoto": 0
+   },
+   {
+    "chave": "jira",
+    "nome": "Jira",
+    "grupo": "Engenharia",
+    "n": 1,
+    "pct": 3.7,
+    "n_regional": 1,
+    "n_remoto": 0
+   },
+   {
+    "chave": "kpi",
+    "nome": "KPIs",
+    "grupo": "Corporativo",
+    "n": 1,
+    "pct": 3.7,
     "n_regional": 1,
     "n_remoto": 0
    },
@@ -395,7 +1182,25 @@
     "nome": "Linux",
     "grupo": "Nuvem e DevOps",
     "n": 1,
-    "pct": 14.3,
+    "pct": 3.7,
+    "n_regional": 1,
+    "n_remoto": 0
+   },
+   {
+    "chave": "powerbi",
+    "nome": "Power BI",
+    "grupo": "Dados e BI",
+    "n": 1,
+    "pct": 3.7,
+    "n_regional": 1,
+    "n_remoto": 0
+   },
+   {
+    "chave": "sap",
+    "nome": "SAP",
+    "grupo": "Corporativo",
+    "n": 1,
+    "pct": 3.7,
     "n_regional": 1,
     "n_remoto": 0
    },
@@ -404,7 +1209,16 @@
     "nome": "Segurança da informação",
     "grupo": "Engenharia",
     "n": 1,
-    "pct": 14.3,
+    "pct": 3.7,
+    "n_regional": 1,
+    "n_remoto": 0
+   },
+   {
+    "chave": "totvs",
+    "nome": "TOTVS/Protheus",
+    "grupo": "Corporativo",
+    "n": 1,
+    "pct": 3.7,
     "n_regional": 1,
     "n_remoto": 0
    }
@@ -1036,16 +1850,16 @@
    }
   },
   "amostra": {
-   "com_descricao": 7,
-   "total": 7,
-   "regional": 7,
+   "com_descricao": 27,
+   "total": 27,
+   "regional": 27,
    "remoto": 0
   }
  },
  "top_n": 25,
  "report_url": "https://felipecjbob.github.io/radar-de-vagas-campina-grande/",
  "state_stats": {
-  "known_jobs": 118,
+  "known_jobs": 119,
   "first_run": false
  },
  "descricao_completa": true

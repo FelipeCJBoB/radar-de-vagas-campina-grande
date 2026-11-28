@@ -4,7 +4,7 @@
 
 perfil: perfil.md            # resumo profissional usado na pontuação e avaliação por IA
 intervalo_dias: 5            # cadência: executa se passaram >= 5 dias da última execução
-lookback_days: 7             # janela de publicação buscada
+lookback_days: 20             # janela de publicação buscada
 first_run_lookback_days: 30  # primeira execução: janela maior para popular o relatório
 
 estado:                      # memória entre rodadas (state/seen.json)
@@ -142,6 +142,10 @@ categorias:
       - estagiario ti
       - estagiario de ti
       - estagiario em ti
+      - auxiliar de ti
+      - auxiliar de informatica
+      - tecnico de informatica
+      - tecnico em informatica
     descricao:
       - suporte a usuarios
       - manutencao

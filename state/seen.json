@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-25T17:25:03",
+ "last_run": "2026-11-28T11:13:01",
  "jobs": {
   "b12b2fe16f624db4": {
    "key": "estagio em rh|petdetodoscampinagrande",
@@ -1441,7 +1441,7 @@
    "source": "linkedin",
    "score": 100,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-28"
   },
   "ba05787be116245b": {
    "key": "assistente financeiro - alto branco (grupo alerta)|jobbol",
@@ -1453,7 +1453,7 @@
    "source": "indeed",
    "score": 98,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-28"
   },
   "e5c5d3204a671927": {
    "key": "assistente administrativo|jobbol",
@@ -1465,7 +1465,7 @@
    "source": "linkedin",
    "score": 97,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-28"
   },
   "26dc445076539113": {
    "key": "assistente de ti campina grande interno|redepharma",
@@ -1479,7 +1479,7 @@
    "source": "indeed",
    "score": 90,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-28"
   },
   "ebc7e6b1cdef9782": {
    "key": "analista de compras jr. - hunicg|unimed",
@@ -1505,7 +1505,7 @@
    "source": "indeed",
    "score": 50,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-28"
   },
   "2b6dce443789f52f": {
    "key": "atendente de telemarketing - vagas meio periodo e vagas noturnas - campina grande/pb - aec|aec",
@@ -1517,7 +1517,19 @@
    "source": "linkedin",
    "score": 89,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-28"
+  },
+  "f95f02043f6d7a4f": {
+   "key": "estagiario de direito|meet recrutamento e selecao",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estagiário de Direito",
+   "company": "Meet Recrutamento e Seleção",
+   "url": "https://br.indeed.com/viewjob?jk=af0ae1d5668a96b9",
+   "source": "indeed",
+   "score": 95,
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-03T10:11:10",
+ "last_run": "2026-12-08T19:16:01",
  "jobs": {
   "b12b2fe16f624db4": {
    "key": "estagio em rh|petdetodoscampinagrande",
@@ -1219,7 +1219,7 @@
    "source": "linkedin",
    "score": 100,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "2175a8b91624cdcf": {
    "key": "jovem aprendiz - ti|unifacisa centro universitario",
@@ -1281,7 +1281,7 @@
    "source": "linkedin",
    "score": 94,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "a194cc689606ed1a": {
    "key": "auxiliar de coordenacao pedagogica - iso colegio e cursos campina grande|iso colegio e cursos",
@@ -1309,7 +1309,7 @@
    "source": "indeed",
    "score": 86,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "2971f542454f4fdf": {
    "key": "jovem aprendiz|banco do brasil",
@@ -1321,7 +1321,7 @@
    "source": "indeed",
    "score": 83,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "d65ffe87901ddb6a": {
    "key": "assistente de rh (recrutador) campina grande pb|redepharma",
@@ -1361,7 +1361,7 @@
    "source": "indeed",
    "score": 59,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "7a332a499fa25d98": {
    "key": "banco de talentos - supervisor de centro de distribuicao - mixing center - campina grande - pb|alpargatas",
@@ -1441,7 +1441,7 @@
    "source": "linkedin",
    "score": 100,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "ba05787be116245b": {
    "key": "assistente financeiro - alto branco (grupo alerta)|jobbol",
@@ -1453,7 +1453,7 @@
    "source": "indeed",
    "score": 98,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "e5c5d3204a671927": {
    "key": "assistente administrativo|jobbol",
@@ -1465,7 +1465,7 @@
    "source": "linkedin",
    "score": 97,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "26dc445076539113": {
    "key": "assistente de ti campina grande interno|redepharma",
@@ -1505,7 +1505,7 @@
    "source": "indeed",
    "score": 50,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "2b6dce443789f52f": {
    "key": "atendente de telemarketing - vagas meio periodo e vagas noturnas - campina grande/pb - aec|aec",
@@ -1541,7 +1541,7 @@
    "source": "linkedin",
    "score": 90,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "3337df440a2d3713": {
    "key": "tecnico de informatica|unimed campina grande",
@@ -1555,7 +1555,7 @@
    "source": "gupy",
    "score": 73,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "5296a34eb7b916f4": {
    "key": "estagiario comercial|grupo parvi",
@@ -1583,7 +1583,9 @@
   },
   "239bbd268367f66b": {
    "key": "assistente administrativo i (facilities) | campina grande-pb|vagas grupo digna",
-   "aliases": [],
+   "aliases": [
+    "assistente administrativo i (facilities) | campina grande-pb|grupo digna"
+   ],
    "ext_keys": [
     "ext:gupy:12979350"
    ],
@@ -1593,7 +1595,7 @@
    "source": "gupy",
    "score": 97,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "0b2ff7f9e2c60fc7": {
    "key": "assistente de sistema bi|proxxima telecom",
@@ -1605,7 +1607,7 @@
    "source": "linkedin",
    "score": 95,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "c94cc895d273ad21": {
    "key": "auxiliar administrativo - quarentena (grupo makarios)|jobbol",
@@ -1617,7 +1619,7 @@
    "source": "indeed",
    "score": 94,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "8a9aae70dec39dc1": {
    "key": "jovem aprendiz - sicredi evolucao (campina grande)|sicredi",
@@ -1631,7 +1633,7 @@
    "source": "indeed",
    "score": 86,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "3c81fcbb2cc33ede": {
    "key": "recepcionista - parque da paz | campina grande - pb|vagas grupo digna",
@@ -1645,7 +1647,7 @@
    "source": "gupy",
    "score": 59,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
   },
   "cb473ea68ada37fd": {
    "key": "supervisor de operacoes logisticas - mixing center - campina grande - pb|alpargatas",
@@ -1659,7 +1661,133 @@
    "source": "gupy",
    "score": 27,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-08"
+  },
+  "d43ef4caedcfec46": {
+   "key": "estagiario relacionamento|clinica medica e odontologica amor saude campina grande - pb ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estagiário Relacionamento",
+   "company": "CLINICA MEDICA E ODONTOLOGICA AMOR SAUDE CAMPINA GRANDE - PB LTDA",
+   "url": "https://br.indeed.com/viewjob?jk=031899150496ef35",
+   "source": "indeed",
+   "score": 100,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "acc053c8dcff673c": {
+   "key": "auxiliar administrativo|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar Administrativo",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-at-jobbol-4499223080",
+   "source": "linkedin",
+   "score": 100,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "b792534c623259d2": {
+   "key": "assistente financeiro|hospital help",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Financeiro",
+   "company": "Hospital HELP",
+   "url": "https://br.linkedin.com/jobs/view/assistente-financeiro-at-hospital-help-4495711553",
+   "source": "linkedin",
+   "score": 98,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "922428c2356f8c6d": {
+   "key": "estagio em administracao - aec|aec centro de contatos",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estágio em Administração - AeC",
+   "company": "AeC Centro de Contatos",
+   "url": "https://br.indeed.com/viewjob?jk=d41c42cad4649634",
+   "source": "indeed",
+   "score": 95,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "2e6d8b59cffe06c1": {
+   "key": "estagio laboratorio|clinica medica e odontologica amor saude campina grande - pb ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estágio Laboratório",
+   "company": "CLINICA MEDICA E ODONTOLOGICA AMOR SAUDE CAMPINA GRANDE - PB LTDA",
+   "url": "https://br.indeed.com/viewjob?jk=37dcaafca8884c7f",
+   "source": "indeed",
+   "score": 89,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "62270e2348400a57": {
+   "key": "estagiario de direito para campina grande|redepharma",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12994027"
+   ],
+   "title": "ESTAGIÁRIO DE DIREITO PARA CAMPINA GRANDE",
+   "company": "redepharma",
+   "url": "https://br.indeed.com/viewjob?jk=974c900057757302",
+   "source": "indeed",
+   "score": 89,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "85cc5ef8ad3828e1": {
+   "key": "jovem aprendiz - vendas|di santinni",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Jovem Aprendiz - VENDAS",
+   "company": "DI SANTINNI",
+   "url": "https://br.indeed.com/viewjob?jk=b2d61a44af1ab156",
+   "source": "indeed",
+   "score": 86,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "072441ba711298d4": {
+   "key": "auxiliar de programacao logistica - mixing center - campina grande - pb|alpargatas",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12968591"
+   ],
+   "title": "Auxiliar de Programação Logística - Mixing Center - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5Njg1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 79,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "c670295929b7ef15": {
+   "key": "assistente de rh/dp (mrh gestao - tambau)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE DE RH/DP (Mrh Gestão - Tambaú)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=e9c8a096a61acf30",
+   "source": "indeed",
+   "score": 68,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  "622ee826290716c2": {
+   "key": "campina grande/pb - supervisor de producao|alpargatas",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12920284"
+   ],
+   "title": "Campina Grande/PB - Supervisor de Produção",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5MjAyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 37,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
   }
  }
 }

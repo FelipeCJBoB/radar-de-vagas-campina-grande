@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T23:23:09",
+ "last_run": "2026-12-19T12:44:03",
  "jobs": {
   "b12b2fe16f624db4": {
    "key": "estagio em rh|petdetodoscampinagrande",
@@ -1595,7 +1595,7 @@
    "source": "gupy",
    "score": 97,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "0b2ff7f9e2c60fc7": {
    "key": "assistente de sistema bi|proxxima telecom",
@@ -1633,7 +1633,7 @@
    "source": "indeed",
    "score": 86,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "3c81fcbb2cc33ede": {
    "key": "recepcionista - parque da paz | campina grande - pb|vagas grupo digna",
@@ -1673,7 +1673,7 @@
    "source": "indeed",
    "score": 100,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "acc053c8dcff673c": {
    "key": "auxiliar administrativo|jobbol",
@@ -1685,7 +1685,7 @@
    "source": "linkedin",
    "score": 100,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "b792534c623259d2": {
    "key": "assistente financeiro|hospital help",
@@ -1697,7 +1697,7 @@
    "source": "linkedin",
    "score": 98,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "922428c2356f8c6d": {
    "key": "estagio em administracao - aec|aec centro de contatos",
@@ -1721,7 +1721,7 @@
    "source": "indeed",
    "score": 89,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "62270e2348400a57": {
    "key": "estagiario de direito para campina grande|redepharma",
@@ -1735,7 +1735,7 @@
    "source": "indeed",
    "score": 89,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "85cc5ef8ad3828e1": {
    "key": "jovem aprendiz - vendas|di santinni",
@@ -1747,7 +1747,7 @@
    "source": "indeed",
    "score": 86,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "072441ba711298d4": {
    "key": "auxiliar de programacao logistica - mixing center - campina grande - pb|alpargatas",
@@ -1773,7 +1773,7 @@
    "source": "indeed",
    "score": 68,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "622ee826290716c2": {
    "key": "campina grande/pb - supervisor de producao|alpargatas",
@@ -1787,7 +1787,7 @@
    "source": "gupy",
    "score": 37,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-19"
   },
   "e9ade184d8af102d": {
    "key": "aprendiz assistente administrativo|guaraves",
@@ -1827,7 +1827,7 @@
    "source": "gupy",
    "score": 98,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "3c6e867239dc0c47": {
    "key": "assistente de administracao pessoal|administrador de redes",
@@ -1841,7 +1841,7 @@
    "source": "gupy",
    "score": 88,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "09a18006bf407799": {
    "key": "estagiario de psicologia/ adm /mkt para campina grande|redepharma",
@@ -1855,7 +1855,7 @@
    "source": "indeed",
    "score": 86,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "a5c479c41e6953e1": {
    "key": "jovem aprendiz|atacado do lojista",
@@ -1867,7 +1867,7 @@
    "source": "indeed",
    "score": 86,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "388ef3568e145d91": {
    "key": "recepcionista em servico de saude|unimed",
@@ -1883,7 +1883,7 @@
    "source": "indeed",
    "score": 65,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "8bbeffd26702fee4": {
    "key": "laboratorista - campina grande - pb|alpargatas",
@@ -1909,7 +1909,191 @@
    "source": "indeed",
    "score": 95,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
+  },
+  "2f98f2a6dc679431": {
+   "key": "assistente administrativo interno campina grande pb|redepharma",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:13027573"
+   ],
+   "title": "ASSISTENTE ADMINISTRATIVO INTERNO CAMPINA GRANDE PB",
+   "company": "redepharma",
+   "url": "https://br.indeed.com/viewjob?jk=616cef0fd403ca11",
+   "source": "indeed",
+   "score": 97,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "78588aac138731b1": {
+   "key": "estagiario administrativo|centro odontologico eydental ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estagiário administrativo",
+   "company": "CENTRO ODONTOLOGICO EYDENTAL LTDA",
+   "url": "https://br.indeed.com/viewjob?jk=4c33f8b5c8ecbc0e",
+   "source": "indeed",
+   "score": 97,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "5303e4089336544e": {
+   "key": "jovem aprendiz | comercial|sao braz s.a. industria e comercio de alimentos",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "JOVEM APRENDIZ | COMERCIAL",
+   "company": "São Braz S.A. Indústria e Comércio de Alimentos",
+   "url": "https://br.linkedin.com/jobs/view/jovem-aprendiz-comercial-at-s%C3%A3o-braz-s-a-ind%C3%BAstria-e-com%C3%A9rcio-de-alimentos-4500360736",
+   "source": "linkedin",
+   "score": 95,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "c9a0dfb1e88e0da8": {
+   "key": "estagio administrativo|servprol servicos e comercio de produtos medicos ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estágio Administrativo",
+   "company": "SERVPROL Serviços e Comércio de produtos médicos ltda",
+   "url": "https://br.indeed.com/viewjob?jk=e0093f3d6d540cb4",
+   "source": "indeed",
+   "score": 91,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "dc108289abd73e16": {
+   "key": "jovem aprendiz - sem experiencia (tguinho)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "JOVEM APRENDIZ - Sem experiência (Tguinho)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=abeed4bc38906d0e",
+   "source": "indeed",
+   "score": 89,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "016cecf07a206131": {
+   "key": "jovem aprendiz|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Jovem Aprendiz",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/jovem-aprendiz-at-jobbol-4502296917",
+   "source": "linkedin",
+   "score": 89,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "902015e76c1ca480": {
+   "key": "assistente de negocios - campina grande - pb|camed microcredito",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12915719"
+   ],
+   "title": "Assistente de Negócios - Campina Grande - PB",
+   "company": "Camed Microcrédito",
+   "url": "https://camedmicrocredito.gupy.io/job/eyJqb2JJZCI6MTI5MTU3MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 88,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "5c9d1dfb006ead4c": {
+   "key": "assistente de recursos humanos (vaga afirmativa para mulheres)|serra de campina alimentos",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:1000021095"
+   ],
+   "title": "Assistente de Recursos Humanos (Vaga afirmativa para Mulheres)",
+   "company": "SERRA DE CAMPINA ALIMENTOS",
+   "url": "https://vaga-ja.com/vagas/serra-de-campina-alimentos/assistente-de-recursos-humanos-vaga-afirmativa-para-mulheres",
+   "source": "gupy",
+   "score": 88,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "2049afafd86eabbc": {
+   "key": "analista administrativo pleno (business intelligence) - campina grande/pb|grupo mooven",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista Administrativo Pleno (Business Intelligence) - Campina Grande/PB",
+   "company": "Grupo Mooven",
+   "url": "https://br.linkedin.com/jobs/view/analista-administrativo-pleno-business-intelligence-campina-grande-pb-at-grupo-mooven-4502908364",
+   "source": "linkedin",
+   "score": 87,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "6d081777c630f43e": {
+   "key": "analista de controladoria jr - campina grande - pb|alpargatas",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12972193"
+   ],
+   "title": "Analista de Controladoria Jr - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5NzIxOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 83,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "749b7b6113eee8a2": {
+   "key": "inspetor de qualidade - campina grande - pb|alpargatas",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12949608"
+   ],
+   "title": "Inspetor de Qualidade - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5NDk2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 69,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "a1c585110e3ed076": {
+   "key": "recepcionista - iso bessa|iso colegio e cursos",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:13022847"
+   ],
+   "title": "Recepcionista - ISO Bessa",
+   "company": "Iso Colégio e Cursos",
+   "url": "https://iso.gupy.io/job/eyJqb2JJZCI6MTMwMjI4NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 65,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "fad1a9ae876d13f1": {
+   "key": "monitor - mixing center - campina grande - pb|alpargatas",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12966217"
+   ],
+   "title": "Monitor - Mixing Center - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5NjYyMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 59,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "f9e0b1b398dbd045": {
+   "key": "faturista (vaga afirmativa para mulheres)|serra de campina alimentos",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:1000021096"
+   ],
+   "title": "Faturista (Vaga afirmativa para Mulheres)",
+   "company": "SERRA DE CAMPINA ALIMENTOS",
+   "url": "https://vaga-ja.com/vagas/serra-de-campina-alimentos/faturista-vaga-afirmativa-para-mulheres",
+   "source": "gupy",
+   "score": 59,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   }
  }
 }
